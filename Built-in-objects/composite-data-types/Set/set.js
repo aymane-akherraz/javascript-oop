@@ -10,7 +10,7 @@ console.log(petsSet.size); // -> 2
 console.log(petsSet.has("cat")); // -> true
 console.log(petsSet.has("shark")); // -> false
 
-// add, delete and clear set
+// handling elements
 
 console.log(petsSet.size); // -> 2
 petsSet.add("shark");
